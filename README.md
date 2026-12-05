@@ -1,96 +1,38 @@
+# TikTok Repost Cleaner
 
-# 🎵 TikTok Repost Cleaner
+A Windows desktop helper using Python, Tkinter and Selenium.
 
-A Python desktop application that helps you manage and remove your TikTok reposts using Selenium automation.
-
-## ✨ Features
-
-- 🖥️ Simple desktop GUI built with Tkinter.
-- 🌐 Automatic Chrome browser launch.
-- 🔐 Manual TikTok login for better account security.
-- 🔎 Scan currently loaded repost video links.
-- 🗑️ Attempt to remove reposts individually.
-- 📊 Progress bar and activity logs.
-- ⚠️ Confirmation before bulk removal.
-- 🛑 Stops when a removal cannot be verified.
-
-## 📸 How It Works
-
-1. Launch the application.
-2. Enter your TikTok username.
-3. Open TikTok in Chrome.
-4. Log in manually.
-5. Navigate to your profile's Reposts tab.
-6. Scan the loaded reposts.
-7. Review the detected links.
-8. Confirm and start the removal process.
-
-## 🛠️ Requirements
-
-- Windows 10 / 11
-- Python 3.10+
+## Requirements
+- Windows 10/11
+- Python 3.10 or newer
 - Google Chrome
-- Internet connection
 
-## 📥 Installation
+## Run
+1. Extract the ZIP.
+2. Open PowerShell in the extracted folder.
+3. Install dependencies:
 
-Clone the repository:
+   ```powershell
+   py -m pip install -r requirements.txt
+   ```
 
-```bash
-git clone https://github.com/YOUR_USERNAME/TikTok_Repost_Cleaner.git
-```
+4. Start the app:
 
-Enter the project directory:
+   ```powershell
+   py main.py
+   ```
 
-```bash
-cd TikTok_Repost_Cleaner
-```
+## Use
+1. Enter your TikTok username without `@`.
+2. Click **Open TikTok & Login**.
+3. Sign in manually in Chrome. Complete any verification yourself.
+4. Open your profile and select the **Reposts** tab manually.
+5. Return to the app and click **Scan Reposts**.
+6. Review the number found, then click **Remove All Reposts** and confirm.
 
-Install dependencies:
-
-```bash
-py -m pip install -r requirements.txt
-```
-
-## 🚀 Usage
-
-Run the application:
-
-```bash
-py main.py
-```
-
-## 📁 Project Structure
-
-```text
-TikTok_Repost_Cleaner/
-│
-├── main.py
-├── browser.py
-├── requirements.txt
-└── README.md
-```
-
-## ⚠️ Important Notes
-
-- TikTok may change its website structure, which can affect automation.
-- The scanner only detects video links currently loaded on the page.
-- Scroll through your Reposts tab and scan again to load additional videos.
-- Removal is best-effort and is not guaranteed.
-- CAPTCHA and OTP verification must be completed manually.
-- Never share your TikTok password, OTP codes, or session cookies.
-- Review your account after running the tool.
-
-## 🔒 Security
-
-This application does not require you to enter your TikTok password into the program. Login is performed manually through Chrome.
-
-## ⚖️ Disclaimer
-
-This is an independent, unofficial project and is not affiliated with, endorsed by, or sponsored by TikTok.
-
-Use this tool responsibly and at your own risk. The developer is not responsible for account restrictions, unexpected changes, or unintended actions.
-
-## 📜 License
-
-MIT License
+## Important limitations
+- TikTok changes its web interface frequently. The selectors used here may stop working.
+- The scan only sees video links currently loaded in the page. Scroll down the Reposts tab and scan again to load more.
+- The app stops when it cannot identify or verify a removal control. It does not bypass CAPTCHA, OTP, login protections, or rate limits.
+- This is best-effort browser automation, not an official TikTok feature. Test cautiously and review the account after each run.
+- Never put your TikTok password, OTP, or session cookies into this project. Login is manual.
